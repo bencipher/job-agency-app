@@ -27,3 +27,10 @@ npm-debug.log
 package-lock.json
 
 local.sqlite
+
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
